@@ -13,10 +13,10 @@
       },
       "thumbnail": {
         "url": "WoodenBench_thumbnails/Object/wooden-bench.webp",
-        "hash": "SHA256:415b14f3535a73d765c6e409a92e8b96c3e6f438c9f6d14a0806552f956412db"
+        "hash": "SHA256:a0164096752a7edca448d43bdda73a29516aaf2fd6b208b7bdaa6784c86e5271"
       },
       "meta": {
-        "catalog_id": "f3273538-4659-47de-bc75-153499c42bba",
+        "catalog_id": "dea5bb0c-ecf2-4e31-8cbb-8bd6174bdcae",
         "properties": [
           {
             "name": "dimensions",
@@ -42,7 +42,7 @@
       },
       "thumbnail": {
         "url": "WoodenStool_thumbnails/Object/wooden-stool.webp",
-        "hash": "SHA256:118ef7bf7f597e55a064fe2942531c81aec42349af8422ce908f8cf229629140"
+        "hash": "SHA256:4a9b78c2aff7498bb8afbe317e71c413b4d15ab22826b41b2e480285bd049389"
       },
       "meta": {
         "catalog_id": "dea5bb0c-ecf2-4e31-8cbb-8bd6174bdcae",
@@ -51,9 +51,9 @@
             "name": "dimensions",
             "type": "IDP_ARRAY",
             "value": [
-              5.555469036102295,
-              5.8412299156188965,
-              5.555469036102295
+              5.555469512939453,
+              5.555468559265137,
+              5.841230392456055
             ],
             "itemtype": "IDP_FLOAT"
           }
@@ -64,14 +64,14 @@
   "files": [
     {
       "path": "WoodenBench.blend",
-      "size_in_bytes": 214003,
-      "hash": "SHA256:efe63f9a539b6294c6535ba4720c4e927073b218fe4562fe57981a2f3ad5c45d",
+      "size_in_bytes": 212500,
+      "hash": "SHA256:8a76dc3dd5a013000750085033105a65c38ecdf0f32ba76bfce33619a3994f99",
       "blender_version": "5.3.31"
     },
     {
       "path": "WoodenStool.blend",
-      "size_in_bytes": 153858,
-      "hash": "SHA256:f604f4182254fc510ef03476c0839e5843f64265c6fd30f6bdb669b1cb219bbc",
+      "size_in_bytes": 156870,
+      "hash": "SHA256:3c2cdd4f1fbaa7110706497afedd98aa01afb51ac68041faf7e08ff297f3f68b",
       "blender_version": "5.3.31"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "asset_count": 1,
-  "file_count": 1,
+  "asset_count": 2,
+  "file_count": 2,
   "assets": [
     {
       "name": "Wooden Bench",
@@ -30,6 +30,35 @@
           }
         ]
       }
+    },
+    {
+      "name": "Wooden Stool",
+      "id_type": "OBJECT",
+      "files": [
+        "WoodenStool.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "WoodenStool_thumbnails/Object/wooden-stool.webp",
+        "hash": "SHA256:118ef7bf7f597e55a064fe2942531c81aec42349af8422ce908f8cf229629140"
+      },
+      "meta": {
+        "catalog_id": "f3273538-4659-47de-bc75-153499c42bba",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              5.555469036102295,
+              5.8412299156188965,
+              5.555469036102295
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
     }
   ],
   "files": [
@@ -37,6 +66,12 @@
       "path": "WoodenBench.blend",
       "size_in_bytes": 190938,
       "hash": "SHA256:bb7765f0622337c896f68c88dd139b8dfc03db245c125ec2254c6a6d58edbbfc",
+      "blender_version": "5.3.31"
+    },
+    {
+      "path": "WoodenStool.blend",
+      "size_in_bytes": 157209,
+      "hash": "SHA256:165f5b82f48e45cdb2243d68aa007251bd43348c2d05a66c3588f47a02a57580",
       "blender_version": "5.3.31"
     }
   ]

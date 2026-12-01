@@ -64,8 +64,8 @@
   "files": [
     {
       "path": "WoodenBench.blend",
-      "size_in_bytes": 216875,
-      "hash": "SHA256:f48948f49ea587ebe33c29ad41a6c24b0453571f475f07bc619a8354d9f0eb5c",
+      "size_in_bytes": 216977,
+      "hash": "SHA256:f8e90cf6f240f588809669c5c6ee19f68e436df51d6a5a7bce10703032f8240e",
       "blender_version": "5.3.31"
     },
     {

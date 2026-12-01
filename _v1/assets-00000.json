@@ -3,7 +3,7 @@
   "file_count": 1,
   "assets": [
     {
-      "name": "WB_FINAL",
+      "name": "Wooden Bench",
       "id_type": "OBJECT",
       "files": [
         "WoodenBench.blend"
@@ -11,16 +11,32 @@
       "bl_versions": {
         "min": "5.3"
       },
+      "thumbnail": {
+        "url": "WoodenBench_thumbnails/Object/wooden-bench.webp",
+        "hash": "SHA256:7a37955d8fb34b1cf9427163d1597af9e5c93699b1904345488a8ab417da9aa7"
+      },
       "meta": {
-        "catalog_id": "f3273538-4659-47de-bc75-153499c42bba"
+        "catalog_id": "f3273538-4659-47de-bc75-153499c42bba",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              13.207897186279297,
+              8.130770683288574,
+              6.463456153869629
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
       }
     }
   ],
   "files": [
     {
       "path": "WoodenBench.blend",
-      "size_in_bytes": 144950,
-      "hash": "SHA256:ddc7a1291016d8b066fbd81195155f4bbc4ea03cd615322766ccbbb4bd2b847e",
+      "size_in_bytes": 192099,
+      "hash": "SHA256:e32c5701627fcfe424ba8f31eccf6c8ca84a92bf3c24dbf2f7cddba25e00fbe4",
       "blender_version": "5.3.31"
     }
   ]

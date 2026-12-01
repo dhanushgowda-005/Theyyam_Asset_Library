@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "asset_size_bytes": 144950,
+  "asset_count": 1,
+  "file_count": 1,
+  "pages": [
+    {
+      "url": "_v1/assets-00000.json",
+      "hash": "SHA256:163e90ef1ca55b1d37b86c4b34a92619e80144cc8023916fe33c82ade21b7b75"
+    }
+  ],
+  "catalogs": [
+    {
+      "path": "3D Models",
+      "uuids": [
+        "f3273538-4659-47de-bc75-153499c42bba"
+      ],
+      "simple_name": "3D Models"
+    }
+  ]
+}

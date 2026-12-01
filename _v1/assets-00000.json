@@ -1,0 +1,27 @@
+{
+  "asset_count": 1,
+  "file_count": 1,
+  "assets": [
+    {
+      "name": "WB_FINAL",
+      "id_type": "OBJECT",
+      "files": [
+        "WoodenBench.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "meta": {
+        "catalog_id": "f3273538-4659-47de-bc75-153499c42bba"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "WoodenBench.blend",
+      "size_in_bytes": 144950,
+      "hash": "SHA256:ddc7a1291016d8b066fbd81195155f4bbc4ea03cd615322766ccbbb4bd2b847e",
+      "blender_version": "5.3.31"
+    }
+  ]
+}

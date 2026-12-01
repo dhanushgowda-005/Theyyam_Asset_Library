@@ -45,7 +45,7 @@
         "hash": "SHA256:118ef7bf7f597e55a064fe2942531c81aec42349af8422ce908f8cf229629140"
       },
       "meta": {
-        "catalog_id": "f3273538-4659-47de-bc75-153499c42bba",
+        "catalog_id": "dea5bb0c-ecf2-4e31-8cbb-8bd6174bdcae",
         "properties": [
           {
             "name": "dimensions",
@@ -70,8 +70,8 @@
     },
     {
       "path": "WoodenStool.blend",
-      "size_in_bytes": 157209,
-      "hash": "SHA256:165f5b82f48e45cdb2243d68aa007251bd43348c2d05a66c3588f47a02a57580",
+      "size_in_bytes": 153858,
+      "hash": "SHA256:f604f4182254fc510ef03476c0839e5843f64265c6fd30f6bdb669b1cb219bbc",
       "blender_version": "5.3.31"
     }
   ]
